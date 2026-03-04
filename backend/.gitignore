@@ -1,0 +1,167 @@
+# ===========================
+# Python
+# ===========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.pyc
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ===========================
+# Virtual Environments
+# ===========================
+chatbot/
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.virtualenv/
+
+# ===========================
+# Environment Variables
+# ===========================
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+*.env
+
+# ===========================
+# Testing & Coverage
+# ===========================
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+pytest.ini
+pytestmark
+
+# ===========================
+# Vector / ML / AI Artifacts
+# ===========================
+vector_files/
+*.faiss
+*.pkl
+*.bin
+*.pt
+*.pth
+*.h5
+*.hdf5
+*.npy
+*.npz
+
+# ===========================
+# Jupyter Notebooks
+# ===========================
+.ipynb_checkpoints
+*.ipynb
+
+# ===========================
+# Logs & Databases
+# ===========================
+*.log
+*.sql
+*.sqlite
+*.sqlite3
+*.db
+logs/
+log/
+
+# ===========================
+# FastAPI / Uvicorn
+# ===========================
+.uvicorn/
+
+# ===========================
+# Uploads & Static Files
+# ===========================
+uploads/
+media/
+static/collected/
+
+# ===========================
+# Type Checking
+# ===========================
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pytype/
+.pyre/
+
+# ===========================
+# Editor & IDE
+# ===========================
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.swp
+*.swo
+*~
+
+# ===========================
+# OS Files
+# ===========================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ===========================
+# Secrets & Keys
+# ===========================
+*.pem
+*.key
+*.cert
+*.crt
+secrets/
+credentials/
